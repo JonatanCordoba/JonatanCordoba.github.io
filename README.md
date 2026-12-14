@@ -1,4 +1,4 @@
-# Jonatan Córdoba | Signal Graph portfolio v0.3.0
+# Jonatan Córdoba | Signal Graph portfolio v0.4.0
 
 Static, bilingual professional website. English pages are in the root, Spanish equivalents in `es/`. Shared CSS, theme script and vector monogram are in `assets/`. No runtime dependencies, third-party scripts, trackers or external font requests.
 
@@ -23,3 +23,26 @@ Official deployment guide: https://docs.github.com/en/pages/getting-started-with
 ## QA and limitations
 
 14 HTML pages checked for one H1, internal file paths, no Research links and no U+2014. 84 isolated Chromium render checks across both themes at 320, 390 and 1280px: no horizontal overflow or script errors; theme toggling passed. Direct HTTP navigation was blocked by the test environment, so on-origin cross-page persistence and live links still need verification. No comprehensive accessibility certification. Montserrat and Inter are specified with system fallbacks, not bundled. Public project development status is from the last documented review and should be rechecked before publishing. No public résumé or private contact details included. No repository changes performed.
+
+## v0.4.0: search and sharing metadata
+
+- Unique English/Spanish titles and descriptions, canonical URLs, reciprocal hreflang, x-default English, WebSite and Person JSON-LD, ProfilePage on home/about, SoftwareSourceCode and breadcrumbs on project details. No ratings, fake credentials or job-posting markup.
+- Localized 1200 x 630 Open Graph and X cards; SVG favicon retained with 96px PNG fallback.
+- Root sitemap.xml (14 canonical URLs), robots.txt, custom non-indexed 404. No tracking scripts or verification tokens. Existing styles, content, theme JS and monogram unchanged; homepage links use canonical directory URLs.
+
+After deployment: verify the HTTPS domain is correct. Add https://jonatancordoba.github.io/ as a URL-prefix property in Google Search Console and use the exact HTML verification file supplied by Google. Commit it to the repository root, verify ownership, and submit sitemap.xml. Inspect the homepage and project URLs; request indexing when appropriate. Keep the verification file. Use LinkedIn Post Inspector to check sharing previews. If switching domains, regenerate all canonical, alternate, social-image, structured-data and sitemap URLs.
+
+Sources (checked 2026-12-14):
+- https://developers.google.com/search/docs/appearance/title-link
+- https://developers.google.com/search/docs/appearance/snippet
+- https://developers.google.com/search/docs/specialty/international/localized-versions
+- https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls
+- https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
+- https://developers.google.com/search/docs/appearance/structured-data/profile-page
+- https://developers.google.com/search/docs/appearance/site-names
+- https://developers.google.com/search/docs/appearance/structured-data/breadcrumb
+- https://ogp.me/
+- https://support.google.com/webmasters/answer/9008080
+- https://www.linkedin.com/post-inspector/
+
+SEO QA is local only. No live indexing, Google rich-result eligibility, sharing preview fetch or ranking outcome is asserted. Original v0.3.0 QA above applies to that release; visual layout code is unchanged in v0.4.0. Social assets use Inter because Montserrat was unavailable locally.

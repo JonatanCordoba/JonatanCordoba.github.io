@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://jonatancordoba.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonatancordoba.github.io/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonatancordoba.github.io/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jonatancordoba.github.io/" />
+  </url>
+  <url>
+    <loc>https://jonatancordoba.github.io/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonatancordoba.github.io/about.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonatancordoba.github.io/es/about.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jonatancordoba.github.io/about.html" />
+  </url>
+  <url>
+    <loc>https://jonatancordoba.github.io/projects.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonatancordoba.github.io/projects.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonatancordoba.github.io/es/projects.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jonatancordoba.github.io/projects.html" />
+  </url>
+  <url>
+    <loc>https://jonatancordoba.github.io/eda-studio.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonatancordoba.github.io/eda-studio.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonatancordoba.github.io/es/eda-studio.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jonatancordoba.github.io/eda-studio.html" />
+  </url>
+  <url>
+    <loc>https://jonatancordoba.github.io/sharpaccess.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonatancordoba.github.io/sharpaccess.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonatancordoba.github.io/es/sharpaccess.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jonatancordoba.github.io/sharpaccess.html" />
+  </url>
+  <url>
+    <loc>https://jonatancordoba.github.io/blog.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonatancordoba.github.io/blog.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonatancordoba.github.io/es/blog.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jonatancordoba.github.io/blog.html" />
+  </url>
+  <url>
+    <loc>https://jonatancordoba.github.io/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonatancordoba.github.io/contact.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonatancordoba.github.io/es/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jonatancordoba.github.io/contact.html" />
+  </url>
+  <url>
+    <loc>https://jonatancordoba.github.io/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonatancordoba.github.io/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonatancordoba.github.io/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jonatancordoba.github.io/" />
+  </url>
+  <url>
+    <loc>https://jonatancordoba.github.io/es/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonatancordoba.github.io/about.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonatancordoba.github.io/es/about.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jonatancordoba.github.io/about.html" />
+  </url>
+  <url>
+    <loc>https://jonatancordoba.github.io/es/projects.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonatancordoba.github.io/projects.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonatancordoba.github.io/es/projects.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jonatancordoba.github.io/projects.html" />
+  </url>
+  <url>
+    <loc>https://jonatancordoba.github.io/es/eda-studio.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonatancordoba.github.io/eda-studio.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonatancordoba.github.io/es/eda-studio.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jonatancordoba.github.io/eda-studio.html" />
+  </url>
+  <url>
+    <loc>https://jonatancordoba.github.io/es/sharpaccess.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonatancordoba.github.io/sharpaccess.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonatancordoba.github.io/es/sharpaccess.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jonatancordoba.github.io/sharpaccess.html" />
+  </url>
+  <url>
+    <loc>https://jonatancordoba.github.io/es/blog.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonatancordoba.github.io/blog.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonatancordoba.github.io/es/blog.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jonatancordoba.github.io/blog.html" />
+  </url>
+  <url>
+    <loc>https://jonatancordoba.github.io/es/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonatancordoba.github.io/contact.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonatancordoba.github.io/es/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jonatancordoba.github.io/contact.html" />
+  </url>
+</urlset>
